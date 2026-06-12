@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexisMedical AI - A4 Landscape Healthcare Infographic & Ecosystem Pitch</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons for Professional UI -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Main Navigation Header -->
+    <header class="main-header">
+        <div class="logo-container">
+            <div class="logo-icon">N</div>
+            <div>
+                <h1 class="logo-text">NEXIS MEDICAL AI</h1>
+                <span style="font-size: 10px; color: var(--success); letter-spacing: 1px; font-weight: 800; text-transform: uppercase;">Vision Intelligence Platform</span>
+            </div>
+        </div>
+
+        <nav class="nav-tabs" role="tablist">
+            <button class="nav-tab-btn active" id="tab-infographic" onclick="switchView('infographic')">
+                <i data-lucide="presentation" class="tab-icon"></i> Investor Infographic (A4)
+            </button>
+            <button class="nav-tab-btn" id="tab-dashboard" onclick="switchView('dashboard')">
+                <i data-lucide="activity" class="tab-icon"></i> Clinical Live Panel
+            </button>
+        </nav>
+
+        <div class="header-actions">
+            <button class="btn-secondary" onclick="window.print()">
+                <i data-lucide="printer"></i> Export PDF (A4)
+            </button>
+            <button class="btn-primary" onclick="switchView('dashboard')">
+                <i data-lucide="play-circle"></i> Live Simulator
+            </button>
+        </div>
+    </header>
+
+    <main class="view-container">
+
+        <!-- ========================================================================
+             1. A4 LANDSCAPE INFOGRAPHIC VIEW (3 PAGES)
+             ======================================================================== -->
+        <section id="infographic-view" class="view-section active">
+            <div class="infographic-deck">
+                
+                <!-- PAGE 1: EXECUTIVE LANDSCAPE & MARKET ANALYSIS -->
+                <article class="landscape-page" id="info-page-1">
+                    <header class="page-header">
+                        <div class="page-brand-box">
+                            <i data-lucide="shield-check" style="color: var(--success); width: 24px; height: 24px;"></i>
+                            <div class="page-title-block">
+                                <h2>AI-Powered Healthcare Vision Intelligence Platform</h2>
+                                <p>Computer Vision + Generative AI for Medical Diagnostics, Monitoring, and Clinical Decision Support</p>
+                            </div>
+                        </div>
+                        <span class="page-badge">Page 1: Market Strategy</span>
+                    </header>
+
+                    <div class="page-content">
+                        <div class="page1-grid">
+                            <!-- Left Column: Major Market Areas -->
+                            <div>
+                                <h3 style="font-size: 16px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+                                    <i data-lucide="grid" style="color: var(--success); width: 18px; height: 18px;"></i>
+                                    SECTION 1: MAJOR MARKET AREAS (Executive Breakdown)
+                                </h3>
+                                <div class="market-panels-grid">
+                                    <!-- Area 1: Medical Imaging -->
+                                    <div class="market-panel-card">
+                                        <div class="panel-title-row">
+                                            <div class="panel-icon-circle"><i data-lucide="scan"></i></div>
+                                            <h4 style="font-size: 13px;">Medical Imaging AI</h4>
+                                        </div>
+                                        <ul class="panel-bullets">
+                                            <li>X-ray Analysis</li>
+                                            <li>CT Scan Analysis</li>
+                                            <li>MRI Analysis</li>
+                                            <li>Cancer Detection</li>
+                                            <li>Stroke Detection</li>
+                                        </ul>
+                                        <div class="panel-nontech-box">
+                                            <strong>Plain English:</strong> Reads radiology scans instantly to spot critical growths or blocks. Helps doctors find diseases faster.
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Area 2: Hospital Monitoring -->
+                                    <div class="market-panel-card">
+                                        <div class="panel-title-row">
+                                            <div class="panel-icon-circle"><i data-lucide="eye"></i></div>
+                                            <h4 style="font-size: 13px;">Hospital Monitoring</h4>
+                                        </div>
+                                        <ul class="panel-bullets">
+                                            <li>Patient Fall Detection</li>
+                                            <li>ICU Patient Monitoring</li>
+                                            <li>PPE Compliance Monitoring</li>
+                                            <li>Hand Hygiene Monitoring</li>
+                                            <li>Hospital Crowd Analytics</li>
+                                        </ul>
+                                        <div class="panel-nontech-box">
+                                            <strong>Plain English:</strong> Watchful smart cameras in patient rooms that notify nurses instantly if a patient falls or sits up dangerously.
+                                        </div>
+                                    </div>
+
+                                    <!-- Area 3: Surgical AI -->
+                                    <div class="market-panel-card">
+                                        <div class="panel-title-row">
+                                            <div class="panel-icon-circle"><i data-lucide="shield"></i></div>
+                                            <h4 style="font-size: 13px;">Surgical AI</h4>
+                                        </div>
+                                        <ul class="panel-bullets">
+                                            <li>Surgical Instrument Tracking</li>
+                                            <li>Robot-Assisted Surgery</li>
+                                            <li>Surgical Navigation</li>
+                                        </ul>
+                                        <div class="panel-nontech-box">
+                                            <strong>Plain English:</strong> Tracks surgical instruments in operating fields to prevent surgeon mistakes and guide incisions in real-time.
+                                        </div>
+                                    </div>
+
+                                    <!-- Area 4: Digital Pathology & Ops -->
+                                    <div class="market-panel-card">
+                                        <div class="panel-title-row">
+                                            <div class="panel-icon-circle"><i data-lucide="microscope"></i></div>
+                                            <h4 style="font-size: 13px;">Digital Pathology & Care</h4>
+                                        </div>
+                                        <ul class="panel-bullets">
+                                            <li>Digital Pathology</li>
+                                            <li>Asset Tracking (Equipment)</li>
+                                            <li>Smart Ambulance Monitoring</li>
+                                        </ul>
+                                        <div class="panel-nontech-box">
+                                            <strong>Plain English:</strong> High-powered microscope analysis that segments cells, and tracks hospital equipment assets in real-time.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Right Column: Market Size & Investment Thesis -->
+                            <div style="display: flex; flex-direction: column; gap: 20px;">
+                                <div>
+                                    <h3 style="font-size: 16px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+                                        <i data-lucide="trending-up" style="color: var(--success); width: 18px; height: 18px;"></i>
+                                        SECTION 2: MARKET SIZE GROWTH
+                                    </h3>
+                                    <div class="market-size-container">
+                                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                                            <span style="font-size: 12px; color: var(--text-secondary); font-weight: 600;">Global Expansion Curve</span>
+                                            <span style="font-size: 10px; background: rgba(37,99,235,0.1); color: var(--primary-light); padding: 2px 8px; border-radius: 20px; font-weight: 700;">Radiology Leading</span>
+                                        </div>
+                                        <div class="growth-chart-wrapper">
+                                            <!-- Growth Curve SVG Overlay -->
+                                            <svg class="chart-growth-curve" viewBox="0 0 300 140" fill="none" preserveAspectRatio="none">
+                                                <path d="M 10 110 Q 150 90 290 20" stroke="var(--success)" stroke-width="3" stroke-dasharray="4" />
+                                                <path d="M 10 110 Q 150 90 290 20 L 290 140 L 10 140 Z" fill="url(#chart-gradient)" opacity="0.1" />
+                                                <defs>
+                                                    <linearGradient id="chart-gradient" x1="0" y1="0" x2="0" y2="1">
+                                                        <stop offset="0%" stop-color="var(--success)" />
+                                                        <stop offset="100%" stop-color="transparent" />
+                                                    </linearGradient>
+                                                </defs>
+                                            </svg>
+                                            
+                                            <div class="chart-pillar today-p">
+                                                <span class="pillar-val">Tens of B</span>
+                                                <span class="pillar-lbl">Today</span>
+                                            </div>
+                                            <div class="chart-pillar future-p">
+                                                <span class="pillar-val">Hundreds of B</span>
+                                                <span class="pillar-lbl">Future (Next Dec)</span>
+                                            </div>
+                                        </div>
+                                        <p style="font-size: 10px; color: var(--text-muted); text-align: center; line-height: 1.3;">
+                                            Upward growth curve driven by demand for radiology workflow scaling, clinical speed, and diagnostic analytics integration.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Section 3: Why Companies Invest -->
+                        <div>
+                            <h3 style="font-size: 15px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+                                <i data-lucide="help-circle" style="color: var(--success); width: 17px; height: 17px;"></i>
+                                SECTION 3: WHY COMPANIES INVEST (Clinical & Business Value)
+                            </h3>
+                            <div class="invest-drivers-grid">
+                                <div class="invest-card">
+                                    <div class="invest-card-icon"><i data-lucide="users-round"></i></div>
+                                    <div>
+                                        <h5>Radiologist Shortage</h5>
+                                        <p>Overworked clinics require fast automation assistants to triage scans.</p>
+                                    </div>
+                                </div>
+                                <div class="invest-card">
+                                    <div class="invest-card-icon"><i data-lucide="file-stack"></i></div>
+                                    <div>
+                                        <h5>Increasing Scan Volumes</h5>
+                                        <p>Scan growth outpaces radiologist hiring by 10x yearly.</p>
+                                    </div>
+                                </div>
+                                <div class="invest-card">
+                                    <div class="invest-card-icon"><i data-lucide="zap"></i></div>
+                                    <div>
+                                        <h5>Faster Diagnosis</h5>
+                                        <p>Saves critical minutes during strokes or acute vascular failure events.</p>
+                                    </div>
+                                </div>
+                                <div class="invest-card">
+                                    <div class="invest-card-icon"><i data-lucide="wallet"></i></div>
+                                    <div>
+                                        <h5>Lower Operational Costs</h5>
+                                        <p>Fewer diagnosis delays equals shorter patient ICU stays and bills.</p>
+                                    </div>
+                                </div>
+                                <div class="invest-card">
+                                    <div class="invest-card-icon"><i data-lucide="activity"></i></div>
+                                    <div>
+                                        <h5>Better Patient Outcomes</h5>
+                                        <p>Spotting cancers early improves long-term survival metrics.</p>
+                                    </div>
+                                </div>
+                                <div class="invest-card">
+                                    <div class="invest-card-icon"><i data-lucide="globe"></i></div>
+                                    <div>
+                                        <h5>Scalable Health Networks</h5>
+                                        <p>Instantly replicates expert diagnostic knowledge globally.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <footer class="page-footer">
+                        <span class="footer-copy">NexisMedical AI Vision Platform Proposal</span>
+                        <span>Clinical Ecosystem Deck • 01 / 03</span>
+                    </footer>
+                </article>
+
+                <!-- PAGE 2: AI DETECTION ENGINE & GENERATIVE CLINICAL WRITER -->
+                <article class="landscape-page" id="info-page-2">
+                    <header class="page-header">
+                        <div class="page-brand-box">
+                            <i data-lucide="shield-check" style="color: var(--success); width: 24px; height: 24px;"></i>
+                            <div class="page-title-block">
+                                <h2>AI-Powered Healthcare Vision Intelligence Platform</h2>
+                                <p>Interactive Computer Vision Error Detection and Generative AI Doctor Report Writer</p>
+                            </div>
+                        </div>
+                        <span class="page-badge">Page 2: Core AI Engine</span>
+                    </header>
+
+                    <div class="page-content">
+                        <div class="page2-grid">
+                            <!-- Left: Computer Vision Error Detection System -->
+                            <div>
+                                <h3 style="font-size: 15px; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between;">
+                                    <span style="display: flex; align-items: center; gap: 8px;">
+                                        <i data-lucide="layout-grid" style="color: var(--success); width: 17px; height: 17px;"></i>
+                                        SECTION 4: COMPUTER VISION ERROR DETECTION SYSTEM
+                                    </span>
+                                    <span style="font-size: 10px; color: var(--text-muted);">Click scan to generate GenAI report</span>
+                                </h3>
+
+                                <div class="cv-detection-dashboard">
+                                    <div class="cv-grid">
+                                        <!-- Chest X-Ray -->
+                                        <div class="cv-preview-box" style="cursor: pointer;" onclick="generateGenAIReport('xray')">
+                                            <img src="medical_xray_scan.png" alt="Chest X-Ray" class="cv-preview-img">
+                                            <!-- Bounding Box Tumor -->
+                                            <div class="cv-bbox" style="border-color: var(--danger); left: 52%; top: 44%; width: 12%; height: 12%;">
+                                                <span class="cv-bbox-tag" style="background: var(--danger);">[ Tumor: 98% ]</span>
+                                            </div>
+                                            <!-- Bounding Box Fracture -->
+                                            <div class="cv-bbox" style="border-color: var(--warning); left: 18%; top: 38%; width: 10%; height: 8%;">
+                                                <span class="cv-bbox-tag" style="background: var(--warning);">[ Fracture: 94% ]</span>
+                                            </div>
+                                            <!-- Non-tech explanation tags -->
+                                            <span class="nontech-overlay-tag">
+                                                <strong>X-Ray:</strong> Spotting lung nodule (Tumor) and clavicle bone crack (Fracture).
+                                            </span>
+                                        </div>
+
+                                        <!-- Brain MRI -->
+                                        <div class="cv-preview-box" style="cursor: pointer;" onclick="generateGenAIReport('mri')">
+                                            <img src="brain_mri_scan.png" alt="Brain MRI" class="cv-preview-img">
+                                            <!-- Bounding Box Stroke -->
+                                            <div class="cv-bbox" style="border-color: var(--danger); left: 45%; top: 32%; width: 18%; height: 18%;">
+                                                <span class="cv-bbox-tag" style="background: var(--danger);">[ Stroke Region: 95% ]</span>
+                                            </div>
+                                            <!-- Semi-transparent segmentation mask -->
+                                            <div class="seg-mask" style="position: absolute; left: 45%; top: 32%; width: 18%; height: 18%; background: rgba(239, 68, 68, 0.25); border-radius: 50%; border: 1px dashed var(--danger);"></div>
+                                            <span class="nontech-overlay-tag">
+                                                <strong>Brain MRI:</strong> Stroke detection (tissue damage due to low blood flow) highlighted in red.
+                                            </span>
+                                        </div>
+
+                                        <!-- CT Scan -->
+                                        <div class="cv-preview-box" style="cursor: pointer;" onclick="generateGenAIReport('ct')">
+                                            <img src="ct_scan.png" alt="CT Scan" class="cv-preview-img">
+                                            <!-- Bounding Box Abnormal Tissue -->
+                                            <div class="cv-bbox" style="border-color: var(--warning); left: 35%; top: 40%; width: 16%; height: 14%;">
+                                                <span class="cv-bbox-tag" style="background: var(--warning);">[ Abnormal Tissue: 92% ]</span>
+                                            </div>
+                                            <span class="nontech-overlay-tag">
+                                                <strong>CT Scan:</strong> Pinpointing deep lesions inside pulmonary soft tissue structure.
+                                            </span>
+                                        </div>
+
+                                        <!-- Blood Slide -->
+                                        <div class="cv-preview-box" style="cursor: pointer;" onclick="generateGenAIReport('pathology')">
+                                            <img src="pathology_cells.png" alt="Blood Cell Pathology" class="cv-preview-img">
+                                            <!-- Bounding Box Cancer Cell -->
+                                            <div class="cv-bbox" style="border-color: var(--danger); left: 28%; top: 22%; width: 14%; height: 14%;">
+                                                <span class="cv-bbox-tag" style="background: var(--danger);">[ Cancer Cell: 99% ]</span>
+                                            </div>
+                                            <span class="nontech-overlay-tag">
+                                                <strong>Pathology:</strong> Locating malignant mutated nuclei stained cell structures.
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Right: Generative AI Assistant -->
+                            <div style="display: flex; flex-direction: column; gap: 10px;">
+                                <h3 style="font-size: 15px; margin-bottom: 2px; display: flex; align-items: center; gap: 8px;">
+                                    <i data-lucide="bot" style="color: var(--success); width: 17px; height: 17px;"></i>
+                                    SECTION 5: GENERATIVE AI ASSISTANT
+                                </h3>
+                                <div class="genai-assistant-container">
+                                    <div style="font-size: 11px; color: var(--text-secondary); line-height: 1.4;">
+                                        <strong>Pipeline:</strong> Medical scan image → CV detects abnormalities → Generative LLM parses labels and drafts structured diagnostic notes.
+                                    </div>
+                                    <div class="genai-report-box" id="genai-clinical-report">
+                                        <div class="genai-header-bar">
+                                            <i data-lucide="terminal" style="width: 14px; height: 14px;"></i>
+                                            <span>NEXIS-MED-LLM CLINICAL REPORT DRAFT</span>
+                                        </div>
+                                        <div id="genai-report-content">
+                                            Select any of the 4 medical scans in the CV dashboard to watch the Generative AI engine construct clinical reports, diagnostic summaries, and treatment paths.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <footer class="page-footer">
+                        <span class="footer-copy">NexisMedical AI Vision Platform Proposal</span>
+                        <span>Clinical Ecosystem Deck • 02 / 03</span>
+                    </footer>
+                </article>
+
+                <!-- PAGE 3: WORKFLOW PIPELINE & ENGINEERING ROADMAP -->
+                <article class="landscape-page" id="info-page-3">
+                    <header class="page-header">
+                        <div class="page-brand-box">
+                            <i data-lucide="shield-check" style="color: var(--success); width: 24px; height: 24px;"></i>
+                            <div class="page-title-block">
+                                <h2>AI-Powered Healthcare Vision Intelligence Platform</h2>
+                                <p>End-to-End Clinical Vision Pipeline, Talent Opportunities & Upskilling Roadmap</p>
+                            </div>
+                        </div>
+                        <span class="page-badge">Page 3: Engineering Roadmap</span>
+                    </header>
+
+                    <div class="page-content">
+                        <div class="page3-grid">
+                            <!-- Left: Section 6 End-to-End Pipeline -->
+                            <div style="display: flex; flex-direction: column; gap: 15px;">
+                                <h3 style="font-size: 15px; display: flex; align-items: center; gap: 8px;">
+                                    <i data-lucide="git-pull-request" style="color: var(--success); width: 17px; height: 17px;"></i>
+                                    SECTION 6: END-TO-END PIPELINE WORKFLOW
+                                </h3>
+                                <div class="pipeline-flow-container">
+                                    <div class="pipeline-diagram">
+                                        <div class="pipeline-step">
+                                            <span class="pipeline-step-num">1</span>
+                                            <span class="pipeline-step-text">Medical Scanner</span>
+                                        </div>
+                                        <div class="pipeline-arrow"><i data-lucide="chevron-right"></i></div>
+                                        <div class="pipeline-step">
+                                            <span class="pipeline-step-num">2</span>
+                                            <span class="pipeline-step-text">Image Acq</span>
+                                        </div>
+                                        <div class="pipeline-arrow"><i data-lucide="chevron-right"></i></div>
+                                        <div class="pipeline-step">
+                                            <span class="pipeline-step-num">3</span>
+                                            <span class="pipeline-step-text">CV Detection</span>
+                                        </div>
+                                        <div class="pipeline-arrow"><i data-lucide="chevron-right"></i></div>
+                                        <div class="pipeline-step">
+                                            <span class="pipeline-step-num">4</span>
+                                            <span class="pipeline-step-text">Bounding Box</span>
+                                        </div>
+                                    </div>
+                                    <div class="pipeline-diagram">
+                                        <div class="pipeline-step">
+                                            <span class="pipeline-step-num">5</span>
+                                            <span class="pipeline-step-text">Segmentation</span>
+                                        </div>
+                                        <div class="pipeline-arrow"><i data-lucide="chevron-right"></i></div>
+                                        <div class="pipeline-step">
+                                            <span class="pipeline-step-num">6</span>
+                                            <span class="pipeline-step-text">Classification</span>
+                                        </div>
+                                        <div class="pipeline-arrow"><i data-lucide="chevron-right"></i></div>
+                                        <div class="pipeline-step">
+                                            <span class="pipeline-step-num">7</span>
+                                            <span class="pipeline-step-text">GenAI Analysis</span>
+                                        </div>
+                                        <div class="pipeline-arrow"><i data-lucide="chevron-right"></i></div>
+                                        <div class="pipeline-step">
+                                            <span class="pipeline-step-num">8</span>
+                                            <span class="pipeline-step-text">Clinical Report</span>
+                                        </div>
+                                    </div>
+                                    <div class="pipeline-diagram">
+                                        <div class="pipeline-step" style="flex: 1; border-color: var(--success); background: var(--success-bg);">
+                                            <span class="pipeline-step-num" style="background:var(--success); color:white;">9</span>
+                                            <span class="pipeline-step-text">Doctor Review</span>
+                                        </div>
+                                        <div class="pipeline-arrow"><i data-lucide="chevron-right"></i></div>
+                                        <div class="pipeline-step" style="flex: 1; border-color: var(--success); background: var(--success-bg);">
+                                            <span class="pipeline-step-num" style="background:var(--success); color:white;">10</span>
+                                            <span class="pipeline-step-text">Hospital Dash</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Right: Section 7 & Section 8 Careers & Roadmap -->
+                            <div class="opp-skills-box">
+                                <h3 style="font-size: 15px; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 8px;">
+                                    <i data-lucide="graduation-cap" style="color: var(--success); width: 17px; height: 17px;"></i>
+                                    SECTION 7: CAREER PATHS & SECTION 8: LEARNING ROADMAP
+                                </h3>
+                                
+                                <div class="career-grid">
+                                    <div class="career-card">
+                                        <h4 style="font-size: 10px; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 8px;">Your Core CV Skills</h4>
+                                        <div class="career-list">
+                                            <div class="career-item"><i data-lucide="circle-check" style="width:12px; color:var(--primary-light);"></i> YOLOv8 / YOLO CV</div>
+                                            <div class="career-item"><i data-lucide="circle-check" style="width:12px; color:var(--primary-light);"></i> Safety AI Systems</div>
+                                            <div class="career-item"><i data-lucide="circle-check" style="width:12px; color:var(--primary-light);"></i> Dashboard Design</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="career-card" style="border-color: rgba(37,99,235,0.25); background: rgba(37,99,235,0.03);">
+                                        <h4 style="font-size: 10px; text-transform: uppercase; color: var(--primary-light); margin-bottom: 8px;">Easiest Hospital GTM Sales</h4>
+                                        <div class="career-list">
+                                            <div class="career-item" style="border-color: rgba(37,99,235,0.15);"><i data-lucide="shopping-cart" style="width:12px; color:var(--primary-light);"></i> Patient Fall Detection</div>
+                                            <div class="career-item" style="border-color: rgba(37,99,235,0.15);"><i data-lucide="shopping-cart" style="width:12px; color:var(--primary-light);"></i> ICU Monitoring</div>
+                                            <div class="career-item" style="border-color: rgba(37,99,235,0.15);"><i data-lucide="shopping-cart" style="width:12px; color:var(--primary-light);"></i> PPE & Crowd Analytics</div>
+                                            <div class="career-item" style="border-color: rgba(37,99,235,0.15);"><i data-lucide="shopping-cart" style="width:12px; color:var(--primary-light);"></i> Equipment Tracking</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="career-card">
+                                        <h4 style="font-size: 10px; text-transform: uppercase; color: var(--success); margin-bottom: 8px;">Healthcare AI Transitions</h4>
+                                        <div class="career-list">
+                                            <div class="career-item" style="border-color: rgba(16,185,129,0.15);"><i data-lucide="chevrons-right" style="width:12px; color:var(--success);"></i> Medical Image Analysis</div>
+                                            <div class="career-item" style="border-color: rgba(16,185,129,0.15);"><i data-lucide="chevrons-right" style="width:12px; color:var(--success);"></i> Pathology & Radiology</div>
+                                            <div class="career-item" style="border-color: rgba(16,185,129,0.15);"><i data-lucide="chevrons-right" style="width:12px; color:var(--success);"></i> Vision-Language Models</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <h4 style="font-size: 11px; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 8px;">Skills & Regulations to Learn (Roadmap)</h4>
+                                    <div class="roadmap-tech-grid">
+                                        <div class="roadmap-tech-pill">DICOM<span>Scans File</span></div>
+                                        <div class="roadmap-tech-pill">nnU-Net<span>Segmentation</span></div>
+                                        <div class="roadmap-tech-pill">3D CNN<span>Volumetric</span></div>
+                                        <div class="roadmap-tech-pill">HIPAA<span>Regulations</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Final Message Banner -->
+                        <div class="final-message-banner">
+                            <p class="final-message-text">
+                                "Healthcare AI is one of the fastest-growing Computer Vision markets, combining Medical Imaging, Generative AI, Detection, Segmentation, and Clinical Intelligence to improve patient outcomes."
+                            </p>
+                        </div>
+                    </div>
+
+                    <footer class="page-footer">
+                        <span class="footer-copy">NexisMedical AI Vision Platform Proposal</span>
+                        <span>Clinical Ecosystem Deck • 03 / 03</span>
+                    </footer>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ========================================================================
+             2. CLINICAL LIVE MONITOR PANEL
+             ======================================================================== -->
+        <section id="dashboard-view" class="view-section">
+            <div class="dashboard-grid" style="display: grid; grid-template-columns: 280px 1fr 340px; gap: 24px; height: calc(100vh - 150px); min-height: 600px;">
+                
+                <!-- Left Sidebar: Streams and Simulation Control -->
+                <aside class="dashboard-panel">
+                    <header class="panel-header">
+                        <span class="panel-title" style="font-size: 13px; font-weight: 700; color: var(--text-primary); text-transform: uppercase; letter-spacing: 0.5px; display: flex; align-items: center; gap: 8px;"><i data-lucide="rss"></i> Active Feeds</span>
+                        <span style="font-size: 10px; background: var(--success-bg); color: var(--success); padding: 2px 8px; border-radius: 4px; font-weight: 800;">LIVE</span>
+                    </header>
+                    <div class="panel-body" style="padding: 15px; display: flex; flex-direction: column; justify-content: space-between; height: calc(100% - 60px);">
+                        <div>
+                            <!-- Simulation Toggle -->
+                            <div class="simulation-card" style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+                                <div class="sim-toggle" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                                    <span class="sim-title" style="font-size: 12px; font-weight: 600;">Simulation Mode</span>
+                                    <label class="switch">
+                                        <input type="checkbox" id="sim-toggle-checkbox" checked onchange="toggleSimulation()">
+                                        <span class="slider-switch"></span>
+                                    </label>
+                                </div>
+                                <p style="font-size: 10px; color: var(--text-muted);">Simulates real-time clinical incidents & anomalies.</p>
+                            </div>
+
+                            <!-- List of Feeds -->
+                            <div class="feed-list" id="feed-list-container">
+                                <!-- Generated via JS -->
+                            </div>
+                        </div>
+                        
+                        <div style="border-top: 1px solid rgba(255, 255, 255, 0.05); padding-top: 15px; margin-top: 15px;">
+                            <button class="btn-secondary" style="width: 100%; justify-content: center; font-size: 12px; padding: 8px 12px; border-color: var(--danger-glow); color: #fca5a5;" onclick="triggerManualAlert()">
+                                <i data-lucide="alert-triangle" style="width: 14px; height: 14px;"></i> Inject Fall Risk Alert
+                            </button>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Center: Viewport Viewer with dynamic bounding boxes -->
+                <main class="dashboard-panel viewport-panel">
+                    <header class="viewport-toolbar" style="height: 50px; background: rgba(11, 15, 25, 0.85); border-bottom: 1px solid var(--border-color); display: flex; align-items: center; justify-content: space-between; padding: 0 20px;">
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <span class="feed-status" id="viewport-status-dot"></span>
+                            <span style="font-family: monospace; font-size: 13px; font-weight: 700;" id="viewport-feed-name">Loading Feed...</span>
+                        </div>
+                        <div>
+                            <button class="btn-secondary" style="padding: 5px 12px; font-size: 12px; display: flex; align-items: center; gap: 6px;" onclick="toggleBoundingBoxes()">
+                                <i data-lucide="eye" style="width: 14px; height: 14px;" id="toggle-boxes-icon"></i> <span id="toggle-boxes-text">Hide Boxes</span>
+                            </button>
+                        </div>
+                    </header>
+
+                    <div class="viewport-content" style="flex-grow:1; display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden;">
+                        <!-- Main Viewport Box container -->
+                        <div class="viewport-img-container" id="viewport-container" style="position:relative; max-width:92%; max-height:92%; box-shadow:var(--shadow-lg); border-radius:8px; overflow:hidden;">
+                            <img src="medical_xray_scan.png" alt="Viewport Feed" class="viewport-img" id="viewport-main-image" style="display:block; max-height:calc(100vh - 270px); width:auto; max-width:100%;">
+                            <!-- Bounding Boxes Draw -->
+                            <div class="viewport-overlay" id="viewport-box-overlay" style="position:absolute; top:0; left:0; width:100%; height:100%; pointer-events:none;"></div>
+                        </div>
+                        <!-- Bounding Box Tooltip -->
+                        <div class="bbox-tooltip" id="bbox-tooltip-popup"></div>
+                    </div>
+
+                    <!-- Bottom Controls: Threshold sliders -->
+                    <footer class="viewport-controls" style="background: rgba(11, 15, 25, 0.85); border-top: 1px solid var(--border-color); padding: 15px 20px; display: flex; align-items: center; justify-content: space-between; gap: 30px;">
+                        <div class="confidence-slider-container">
+                            <span class="control-label" style="font-size: 11px; font-weight: 700; color: var(--text-secondary);">Confidence Min Limit</span>
+                            <input type="range" min="15" max="95" value="50" class="conf-slider" id="confidence-range-input" oninput="updateConfidenceSlider(this.value)">
+                            <span class="conf-val" id="confidence-display-val" style="font-size: 12px; font-weight: 700;">0.50</span>
+                        </div>
+                        <div class="control-group" style="display:flex; align-items:center; gap:8px;">
+                            <span class="control-label" style="font-size: 11px;">Active Detections:</span>
+                            <span style="font-size: 12px; font-weight: 800; background: var(--success-bg); color: var(--success); padding: 3px 8px; border-radius: 4px;" id="active-detections-count">0</span>
+                        </div>
+                    </footer>
+                </main>
+
+                <!-- Right Sidebar: Diagnostics & PACS Metadata -->
+                <aside class="dashboard-panel">
+                    <div class="inspector-tabs">
+                        <button class="inspector-tab-btn active" id="tab-btn-alerts" onclick="switchInspectorTab('alerts')">Active Alerts</button>
+                        <button class="inspector-tab-btn" id="tab-btn-dicom" onclick="switchInspectorTab('dicom')">PACS DICOM Inspect</button>
+                    </div>
+
+                    <div class="panel-body" style="padding-top: 5px; height: calc(100% - 50px);">
+                        
+                        <!-- Panel A: Active Alerts Feed -->
+                        <div id="inspector-panel-alerts" class="inspector-panel active">
+                            <div class="alert-feed" id="alert-feed-container">
+                                <!-- Dynamic alerts list generated in JS -->
+                            </div>
+                        </div>
+
+                        <!-- Panel B: DICOM Metadata/Inspection Panel -->
+                        <div id="inspector-panel-dicom" class="inspector-panel" style="display: none;">
+                            <div class="dicom-inspector">
+                                <h4 style="font-size: 12px; color: var(--success); margin-bottom: 6px;">PACS Scans Headers</h4>
+                                <div class="metadata-grid" id="dicom-metadata-container">
+                                    <!-- Rendered dynamically -->
+                                </div>
+
+                                <div class="detection-details-card" style="margin-top:15px;">
+                                    <div class="detection-class-header">
+                                        <span style="font-size: 10px; text-transform: uppercase; color: var(--text-muted);">Current Class Selection</span>
+                                        <span class="class-badge" id="details-class-badge" style="background: var(--danger-glow); color: #fca5a5;">--</span>
+                                    </div>
+                                    <p style="font-size: 12px; color: var(--text-secondary); line-height: 1.5; margin-top:8px;" id="details-class-description">
+                                        Hover or click on bounding boxes in the main diagnostic screen to view spatial dimensions and non-technical explanations.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
